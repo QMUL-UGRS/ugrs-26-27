@@ -1,17 +1,13 @@
 ---
-title: "Title to be announced"
+title: "When 73 statisticians disagree"
 speaker: "Prof Silvia Liverani"
 affiliation: "Professor in Statistics, Queen Mary University of London"
 abstract: >
-  Silvia Liverani is Head of the Centre for Probability, Statistics and Data
-  Science at Queen Mary. Her research focuses on Bayesian modelling and clustering
-  methods, in particular Dirichlet process mixture models, Bayesian
-  spatio-temporal models and survival response models. She has applied these
-  ideas in very diverse areas, including genetics, epidemiology, road traffic
-  accidents, football and environmental health, and currently supervises PhD
-  projects on Bayesian modelling of epidemiological and biodiversity data.
+  When 73 analyst teams tackled the same dataset and research question
+  independently, they reached surprisingly different conclusions — showing that
+  disagreement among statisticians is a natural part of the process, not a
+  failure. The talk explores what this means for how we do and report science,
+  and what practical tools can help.
 date: 2026-11-20
 tags: [statistics, bayesian-modelling, data-science]
 ---
-
-Talk title and abstract to follow.
