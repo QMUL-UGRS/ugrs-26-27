@@ -7,17 +7,20 @@ title: Schedule
   <p class="subhead">{{ site.term }}. Talks run {{ site.schedule_day }}s, {{ site.schedule_time }}, in {{ site.schedule_room }}, and are free and open to all undergraduates at {{ site.university }}.</p>
 </div>
 
-{% assign now = site.time | date: "%s" %}
+{% assign now = site.time | date: "%s" | plus: 0 %}
+{% assign season_start = site.season_start | date: "%s" | plus: 0 %}
+{% assign talk_no = 0 %}
 {% assign all_talks = site.talks | where_exp: "t", "t.date" | sort: "date" %}
 {% assign shown = 0 %}
 <div class="card-grid">
   {% for talk in all_talks %}
-    {% assign talk_time = talk.date | date: "%s" %}
+    {% assign talk_time = talk.date | date: "%s" | plus: 0 %}
+    {% if talk_time >= season_start %}{% assign talk_no = talk_no | plus: 1 %}{% endif %}
     {% if talk_time >= now %}
       {% assign shown = shown | plus: 1 %}
       <article class="talk-card{% if talk.placeholder %} is-placeholder{% endif %}">
         <div class="card-top">
-          <span class="callno">{{ site.short_title }}&nbsp;{{ shown | prepend: "00" | slice: -3, 3 }}{% if talk.placeholder %}<span class="placeholder-flag">Sample listing</span>{% endif %}</span>
+          <span class="callno">{{ site.short_title }}&nbsp;{{ talk_no | prepend: "00" | slice: -3, 3 }}{% if talk.placeholder %}<span class="placeholder-flag">Sample listing</span>{% endif %}</span>
           <span class="meta">{{ talk.date | date: "%-d %b %Y" }} &middot; {{ talk.time }} &middot; {{ talk.room }}</span>
         </div>
         <h3><a href="{{ talk.url | relative_url }}">{{ talk.title }}</a></h3>

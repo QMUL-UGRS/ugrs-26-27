@@ -4,6 +4,8 @@ tagline: "A weekly seminar bringing cutting-edge QMUL mathematics research to an
 university: "Queen Mary University of London"
 department: "School of Mathematical Sciences"
 term: "Semester 1 2026"
+# Talks dated on or after this are numbered UGRS 001, 002, ... in date order.
+season_start: 2026-09-01
 schedule_day: "Friday"
 schedule_time: &schedule_time "16:00–17:30"
 schedule_room: &schedule_room "Mathematical Sciences Building, MB-203"

@@ -1,6 +1,6 @@
 ---
 title: "Topological Data Analysis: revealing the hidden shape of data"
-speaker: "Flavio Gualtieri"
+speaker: "Mr Flavio Gualtieri"
 affiliation: "PhD student, Queen Mary University of London"
 date: 2026-10-02
 abstract: |
